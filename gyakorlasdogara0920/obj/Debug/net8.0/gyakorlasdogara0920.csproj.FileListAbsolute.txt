@@ -1,0 +1,14 @@
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.AssemblyInfoInputs.cache
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.AssemblyInfo.cs
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.csproj.CoreCompileInputs.cache
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\bin\Debug\net8.0\gyakorlasdogara0920.exe
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\bin\Debug\net8.0\gyakorlasdogara0920.deps.json
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\bin\Debug\net8.0\gyakorlasdogara0920.runtimeconfig.json
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\bin\Debug\net8.0\gyakorlasdogara0920.dll
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\bin\Debug\net8.0\gyakorlasdogara0920.pdb
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.dll
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\refint\gyakorlasdogara0920.dll
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.pdb
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\gyakorlasdogara0920.genruntimeconfig.cache
+C:\Users\zetix\source\repos\gyakorlasdogara0920\gyakorlasdogara0920\obj\Debug\net8.0\ref\gyakorlasdogara0920.dll
